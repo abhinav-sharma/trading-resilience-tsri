@@ -1,0 +1,16 @@
+# Python 3.10 or newer.
+#
+# Minimum versions, not exact pins: the package versions of the environment
+# that produced the committed results.json were not recorded at run time, so
+# pinning them here would be a guess. run_all.py now writes the Python and
+# package versions into results.json under "_meta", so every future run is
+# self-documenting and exactly reproducible from that record.
+pandas>=2.0
+numpy>=1.26
+matplotlib>=3.7
+# Required by pandas.DataFrame.to_latex, which every table-writing script uses.
+jinja2>=3.1.2
+scipy>=1.11
+statsmodels>=0.14
+lifelines>=0.27
+simpy>=4.0

@@ -1,0 +1,32 @@
+\begin{table}
+\caption{TSRI scoring rubric. Each dimension scored 0--10 from incident metadata; see Section~4.6 for full operationalization.}
+\label{tab:tsri_rubric}
+\begin{tabular}{llp{9cm}}
+\toprule
+Dimension & Score & Criterion \\
+\midrule
+D1_redundancy & 10 & Effective automated failover; system stayed up or switched <1 min \\
+D1_redundancy & 8 & Partial failover; degraded service but not full halt \\
+D1_redundancy & 5 & Manual failover initiated but delayed (>15 min lag) \\
+D1_redundancy & 2 & Failover attempted but failed; full outage resulted \\
+D1_redundancy & 0 & No failover mechanism; no backup; single point of failure \\
+D2_detection & 10 & Automated monitoring detected issue <1 min; alert fired \\
+D2_detection & 7 & Issue detected within 5–15 min via monitoring or customer reports \\
+D2_detection & 4 & Delayed detection (>15 min); reactive not proactive \\
+D2_detection & 0 & No documented detection mechanism; issue noticed externally \\
+D3_recovery_time & Formula & 10 × exp(−duration / 180) where duration is in minutes; NaN → 5.0 (neutral) \\
+D4_blast_radius & 10 & Single symbol or isolated partition; <5% of instruments affected \\
+D4_blast_radius & 7 & Partial outage; one asset class or product line \\
+D4_blast_radius & 4 & Multiple product classes; significant subset of market \\
+D4_blast_radius & 0 & Full-halt; entire exchange or firm trading suspended \\
+D5_control_layer & 10 & Kill switch + circuit breakers + cancel-on-disconnect all present and effective \\
+D5_control_layer & 7 & Circuit breakers active; partial kill-switch coverage \\
+D5_control_layer & 4 & Some controls present; ineffective or absent for root cause \\
+D5_control_layer & 0 & No documented control layer; runaway orders or unchecked cascade \\
+D6_data_feed & 10 & Redundant data feeds; single-feed failure caused no trading impact \\
+D6_data_feed & 7 & Some feed redundancy; partial impact when primary failed \\
+D6_data_feed & 4 & Single feed; failure propagated to trading but recovered fast \\
+D6_data_feed & 0 & Single feed; SIP or primary feed failure halted all trading \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use this dataset or code, please cite both the software/dataset release and the paper."
+title: "Trading System Resilience: Incident Dataset, TSRI Scoring, and Analytical Models"
+abstract: >-
+  Replication package for a study of resilience in always-on electronic trading
+  systems: a hand-coded dataset of 40 trading-infrastructure incidents
+  (2010-2025) compiled from public sources, the Trading System Resilience Index
+  (TSRI) rubric and scoring, a continuous-time Markov chain availability model,
+  an M/M/c order-gateway queueing model, a SimPy discrete-event simulation used
+  to validate both, and the correctness guards that check them against
+  independent references.
+type: software
+authors:
+  - family-names: Sharma
+    given-names: Abhinav
+    orcid: "https://orcid.org/0009-0007-1414-4784"
+  - family-names: Ragupathy
+    given-names: Viswapriyan
+    orcid: "https://orcid.org/0009-0005-4806-3953"
+version: "1.0.0"
+date-released: "2026-12-14"
+license: MIT
+keywords:
+  - trading systems
+  - resilience
+  - availability
+  - Markov chain
+  - queueing theory
+  - discrete-event simulation
+  - incident analysis
+  - financial market infrastructure
+references:
+  - type: article
+    title: >-
+      Quantifying Resilience in Always-On Trading Systems: A Markov Chain,
+      Queueing-Theoretic, and Simulation-Validated Framework with an Empirical
+      Incident Dataset
+    authors:
+      - family-names: Sharma
+        given-names: Abhinav
+      - family-names: Ragupathy
+        given-names: Viswapriyan
+    year: 2026
+    notes: "Submitted to IEEE Access."

@@ -1,0 +1,33 @@
+id,date,entity,sector,root_cause_class,during_volatility,duration_min,duration_precision,scope,reach_proxy,regulatory_outcome,resilience_notes,source,verify
+1,2012-08-01,Knight Capital,HFT/firm,software/deploy,N,45,approx,full-halt (firm runaway orders),N/A,"enforcement (SEC ~$12M; ~$440M loss)","incomplete code deployment triggered runaway orders; no effective kill switch; near-collapse",SEC/Reuters,TRUE
+2,2010-05-06,US equity markets (Flash Crash),HFT/firm,capacity-under-volatility,Y,36,approx,partial,N/A,"inquiry (SEC-CFTC report)","liquidity withdrawal + HFT feedback; prompted limit-up/limit-down + circuit-breaker reforms","SEC-CFTC 2010 report",TRUE
+3,2012-05-18,Nasdaq (Facebook IPO),exchange/infrastructure,software/deploy,N,150,approx,partial (IPO cross),N/A,"fine (SEC $10M)","IPO cross race condition; delayed/uncertain confirmations; large dealer losses",SEC/Reuters,TRUE
+4,2012-03-23,BATS Global Markets (own IPO),exchange/infrastructure,software/deploy,N,,unknown,partial,N/A,none,"software bug forced cancellation of its own IPO",Reuters,TRUE
+5,2013-08-22,Nasdaq (SIP 'flash freeze'),exchange/infrastructure,market-data-feed,N,180,approx,full-halt,N/A,inquiry,"SIP connectivity failure halted all Nasdaq-listed trading (~3h)",Reuters,TRUE
+6,2015-07-08,NYSE,exchange/infrastructure,software/deploy,N,210,approx,full-halt,N/A,inquiry,"configuration/software issue; ~3.5h halt",Reuters,TRUE
+7,2015-03-31,NYSE Arca,exchange/infrastructure,software/deploy,N,,unknown,partial (ETFs),N/A,none,"technical glitch; some ETFs temporarily unavailable",Reuters,TRUE
+8,2019-08-16,London Stock Exchange,exchange/infrastructure,software/deploy,N,100,approx,partial (delayed open),N/A,inquiry,"software issue delayed market open (~1h40m)",Reuters,TRUE
+9,2020-03-02,Robinhood,brokerage,capacity-under-volatility,Y,390,approx,full-halt (app),high (widespread),fine (FINRA later),"full trading-day outage amid rebound; load/DNS issues reported",Bloomberg/Axios,TRUE
+10,2020-03-09,Robinhood,brokerage,capacity-under-volatility,Y,,bucket (hours),full-halt (app),high,fine,"second outage within a week on a high-volume day",Reuters,TRUE
+11,2020-07-01,Deutsche Boerse Xetra,exchange/infrastructure,third-party/supply-chain,N,180,approx,full-halt,N/A,none,"third-party software problem (~3h)",Reuters,TRUE
+12,2020-08-25,NZX (New Zealand Exchange),exchange/infrastructure,cyber/DDoS,N,,bucket (4 days),partial/full,N/A,inquiry,"sustained DDoS attacks; multi-day disruptions",Reuters,TRUE
+13,2020-10-01,Tokyo Stock Exchange,exchange/infrastructure,hardware,N,,bucket (full day),full-halt,N/A,"enforcement (exec resignations; FSA action)","Arrowhead hardware failure; failover did not auto-trigger; worst-ever full-day halt",Reuters,TRUE
+14,2020-11-02,Euronext / STOXX (Qontigo),exchange/infrastructure,market-data-feed,N,60,approx,partial (delayed index open),N/A,none,"index data input problems delayed open (~1h+)",Reuters,TRUE
+15,2020-11-16,ASX (Australian Securities Exchange),exchange/infrastructure,software/deploy,N,,bucket (restarted next day),full-halt,N/A,inquiry (ASIC),"software issue post-upgrade halted trading soon after open",Reuters,TRUE
+16,2021-02-24,NSE India,exchange/infrastructure,connectivity,N,240,approx,full-halt,N/A,inquiry (SEBI),"telecom/connectivity failure; ~4h halt",Reuters/Business Standard,TRUE
+17,2021-09-06,Hong Kong Exchanges (HKEX),exchange/infrastructure,connectivity,N,50,approx,partial,N/A,none,"internet/connectivity outage (<1h)",Reuters,TRUE
+18,2022-03-21,ASX24 (futures/options),exchange/infrastructure,hardware,N,,bucket (several hours),full-halt (derivatives),N/A,inquiry,"hardware-related issue froze the futures market",Reuters,TRUE
+19,2023-12-01,Fidelity,brokerage,unknown,N,30,approx,partial (login/app),medium,none,"customers reported site/app login issues",news,TRUE
+20,2024-07-19,CrowdStrike global IT outage,third-party/supply-chain,third-party/supply-chain,N,,bucket (varies),partial,N/A,none (finance),"faulty endpoint update; many brokerages/exchanges rode through with minimal disruption — RESILIENCE COUNTER-EXAMPLE",news,TRUE
+21,2024-08-05,Charles Schwab,brokerage,capacity-under-volatility,Y,120,approx,full-halt (login/trade),high (~14500 Downdetector),inquiry (SEC monitoring),"global selloff; login/trading impaired ~2h+",Reuters/Cybernews,TRUE
+22,2024-08-05,Fidelity,brokerage,capacity-under-volatility,Y,,bucket (intermittent),partial,medium (~3500),none,"intermittent login issues during selloff",news,TRUE
+23,2024-08-05,Vanguard,brokerage,capacity-under-volatility,Y,,bucket,partial,medium (~3000),none,"login delays during selloff",news,TRUE
+24,2024-08-05,Robinhood,brokerage,capacity-under-volatility,Y,,bucket,partial,medium,none,"app issues / trading pause during selloff",news,TRUE
+25,2024-08-05,E*TRADE,brokerage,capacity-under-volatility,Y,,bucket,partial,low,none,"app issues during selloff",news,TRUE
+26,2024-08-05,Interactive Brokers,brokerage,capacity-under-volatility,Y,,bucket,partial,low,none,"some users reported problems during selloff",news,TRUE
+27,2024-08-05,TD Ameritrade (Schwab),brokerage,capacity-under-volatility,Y,,bucket,partial,low (~1800),none,"issues reported during selloff",news,TRUE
+28,2024-12-20,ASX CHESS,exchange/infrastructure,software/deploy,N,,bucket,partial (settlement),N/A,enforcement (ASIC suit re CHESS),"clearing/settlement (CHESS) outage delayed settlement pre-Christmas",Reuters,TRUE
+29,2025-11-26,CME Group,exchange/infrastructure,third-party/supply-chain,N,,unknown,partial/full,N/A,inquiry,"outage that triggered 2025 exchange-outage coverage; VERIFY cause & duration",Reuters,TRUE
+30,2018-10-09,Tokyo Stock Exchange,exchange/infrastructure,market-data-feed,N,,bucket,partial (~40 brokers),N/A,none,"data transmission issue; ~40 brokers could not execute orders",Reuters,TRUE
+31,2017-07-11,NSE India,exchange/infrastructure,software/deploy,N,180,approx,full-halt,N/A,inquiry,"quotation feed stopped updating; ~3h halt",Business Standard,TRUE
+32,2014-07-03,BSE India,exchange/infrastructure,connectivity,N,180,approx,full-halt,N/A,none,"network outage (~3h)",Business Standard,TRUE

@@ -1,0 +1,15 @@
+\begin{table}
+\caption{Minimum number of order-gateway servers (c) required to keep the Erlang-C queuing probability below a given threshold under burst load. λ_normal = 1,000 orders/s; μ = 400 orders/s per server.}
+\label{tab:capacity_headroom}
+\begin{tabular}{lcccc}
+\toprule
+Burst (×normal) & Offered load a & Min c (P_w≤1%) & Min c (P_w≤5%) & Min c (P_w≤10%) \\
+\midrule
+2× & 5 & 12 & 10 & 9 \\
+5× & 12 & 23 & 20 & 19 \\
+10× & 25 & 39 & 35 & 33 \\
+15× & 38 & 54 & 49 & 47 \\
+20× & 50 & 68 & 64 & 61 \\
+\bottomrule
+\end{tabular}
+\end{table}

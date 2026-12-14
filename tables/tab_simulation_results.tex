@@ -1,0 +1,15 @@
+\begin{table}
+\caption{SimPy DES results (mean $\pm$ 95\% CI over 50 replications). Stress-test scenario: MTBF=4h/node; MTTR=3h; 10$\times$ burst at t=2h for 30 min. Long-run CTMC availability uses MTBF$\approx$11 yr (calibrated from dataset).}
+\label{tab:sim_results}
+\begin{tabular}{lcccccc}
+\toprule
+n & DES A (%, mean±CI) & Theory A (stress,%) & CTMC A (long-run,%) & Downtime (min/8h) & Drop rate (%) & Outage events/session \\
+\midrule
+1 & 59.673±7.070 & 57.143 & 99.99400 & 191.55±33.58 & 84.78 & 1.22 \\
+2 & 83.931±5.185 & 81.633 & 100.00000 & 76.33±24.63 & 67.51 & 0.86 \\
+3 & 92.781±3.293 & 92.128 & 100.00000 & 34.29±15.64 & 54.60 & 0.50 \\
+4 & 96.878±1.972 & 96.626 & 100.00000 & 14.83±9.37 & 46.76 & 0.34 \\
+5 & 98.810±1.038 & 98.554 & 100.00000 & 5.65±4.93 & 40.75 & 0.18 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,193 @@
+{
+  "_meta": {
+    "generated": "2026-09-14T00:30:10",
+    "git_commit": null,
+    "note": "Machine-generated. Every number quoted in the manuscript should trace to this file. Do not edit by hand.",
+    "skip_sim": false
+  },
+  "ctmc": {
+    "A_service_weighted": 0.9999806954842415,
+    "A_strict_pi0": 0.999977879723429,
+    "MTTF_years": 22.5,
+    "MTTR_min": 195.0,
+    "annual_downtime_min_at_A": 10.146453482661943,
+    "annual_downtime_min_at_A0": 11.62641736571901,
+    "flow_ratio_pi3_over_pi2": 12.000000000000002,
+    "pi": [
+      0.999977879723429,
+      5.6315216251054024e-06,
+      1.2683657650683871e-06,
+      1.5220389180820647e-05
+    ],
+    "pi_residual": 1.3526037877479568e-23,
+    "rates_per_minute": {
+      "lambda_c": 2.536783358701167e-08,
+      "lambda_d": 6.257398951462879e-08,
+      "lambda_f": 8.45594452900389e-08,
+      "mu_i": 0.06666666666666667,
+      "mu_r": 0.005555555555555556,
+      "mu_s": 0.011111111111111112
+    }
+  },
+  "duration": {
+    "iqr_min": [
+      78.5,
+      195.0
+    ],
+    "max_min": 630.0,
+    "mean_min": 163.875,
+    "median_min": 163.5,
+    "min_min": 30.0,
+    "n_observed": 24,
+    "n_with_imputed": 36,
+    "p90_min": 237.0,
+    "sd_min": 130.22031915849053
+  },
+  "logistic_regression": {
+    "n": 40,
+    "note": "No predictor significant at alpha=0.05; reported as a null result.",
+    "odds_ratios": [
+      {
+        "95% CI (hi)": 1.461,
+        "95% CI (lo)": 0.013,
+        "OR": 0.138,
+        "Predictor": "Intercept",
+        "p-value": 0.0999
+      },
+      {
+        "95% CI (hi)": 58.636,
+        "95% CI (lo)": 0.451,
+        "OR": 5.144,
+        "Predictor": "During volatility",
+        "p-value": 0.1871
+      },
+      {
+        "95% CI (hi)": 9.207,
+        "95% CI (lo)": 0.495,
+        "OR": 2.136,
+        "Predictor": "Full halt",
+        "p-value": 0.3087
+      },
+      {
+        "95% CI (hi)": 16.2,
+        "95% CI (lo)": 0.144,
+        "OR": 1.526,
+        "Predictor": "Exchange sector",
+        "p-value": 0.7256
+      }
+    ],
+    "outcome": "regulatory action (fine or enforcement)"
+  },
+  "queueing": {
+    "P_wait_baseline": 0.31985670419652,
+    "P_wait_baseline_reference": 0.3198567041965199,
+    "a_normal": 2.5,
+    "c_baseline": 4,
+    "lambda_normal_per_s": 1000.0,
+    "min_servers_1pct": {
+      "10x": 39,
+      "15x": 54,
+      "20x": 68,
+      "2x": 12,
+      "5x": 23
+    },
+    "mu_per_server_per_s": 400.0,
+    "rho_baseline": 0.625
+  },
+  "simulation": {
+    "A_node_ctmc_longrun": 0.999977879723429,
+    "A_node_stress": 0.5714285714285714,
+    "per_n": [
+      {
+        "des_availability": 0.5967326315789474,
+        "des_ci95": 0.07069907019574818,
+        "downtime_min_per_8h": 191.55200000000002,
+        "drop_rate": 0.8478121048745417,
+        "n": 1,
+        "outage_events_per_session": 1.22,
+        "theory_availability_stress": 0.5714285714285714
+      },
+      {
+        "des_availability": 0.8393080701754385,
+        "des_ci95": 0.05184692679499555,
+        "downtime_min_per_8h": 76.32866666666668,
+        "drop_rate": 0.6751351635600823,
+        "n": 2,
+        "outage_events_per_session": 0.86,
+        "theory_availability_stress": 0.8163265306122449
+      },
+      {
+        "des_availability": 0.9278133333333334,
+        "des_ci95": 0.032932668371891835,
+        "downtime_min_per_8h": 34.28866666666667,
+        "drop_rate": 0.5459733509040506,
+        "n": 3,
+        "outage_events_per_session": 0.5,
+        "theory_availability_stress": 0.9212827988338192
+      },
+      {
+        "des_availability": 0.9687831578947369,
+        "des_ci95": 0.019719958729634387,
+        "downtime_min_per_8h": 14.828000000000001,
+        "drop_rate": 0.4676486922836564,
+        "n": 4,
+        "outage_events_per_session": 0.34,
+        "theory_availability_stress": 0.9662640566430654
+      },
+      {
+        "des_availability": 0.9881038596491228,
+        "des_ci95": 0.0103822545932418,
+        "downtime_min_per_8h": 5.650666666666667,
+        "drop_rate": 0.4075099039592596,
+        "n": 5,
+        "outage_events_per_session": 0.18,
+        "theory_availability_stress": 0.9855417385613138
+      }
+    ]
+  },
+  "stats": {
+    "rc_sector_chi2": {
+      "chi2": 44.78683127572016,
+      "dof": 21,
+      "p": 0.0018470252676630109
+    },
+    "spearman_duration_regaction": {
+      "p": 0.038864489296052955,
+      "rho": 0.34577293062658243
+    },
+    "spearman_duration_scope": {
+      "p": 0.01332342928848887,
+      "rho": 0.4087294207995138
+    },
+    "vol_fullhalt_fisher": {
+      "OR": 0.6666666666666666,
+      "p": 0.720857390212229
+    },
+    "vol_regaction_fisher": {
+      "OR": 3.2857142857142856,
+      "p": 0.13291606047273677
+    }
+  },
+  "tsri": {
+    "caveat": "D3 is a deterministic function of duration, so the TSRI-duration correlation is partly constructive; the scope correlation is the substantive validation.",
+    "highest_entity": "US equity markets (Flash Crash)",
+    "lowest_entity": "London Metal Exchange (LME) \u2013 nickel",
+    "max": 6.196826882694955,
+    "mean": 4.118121994024458,
+    "min": 1.8000000013582858,
+    "n": 40,
+    "sd": 1.32839307039446,
+    "spearman_vs_duration": {
+      "p": 7.039568441048418e-08,
+      "rho": -0.7612337008445099
+    },
+    "spearman_vs_regulatory": {
+      "p": 0.09336533327904421,
+      "rho": -0.26891548106135266
+    },
+    "spearman_vs_scope": {
+      "p": 1.1890122077148756e-09,
+      "rho": -0.7915966207125703
+    }
+  }
+}

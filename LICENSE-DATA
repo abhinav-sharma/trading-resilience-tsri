@@ -1,0 +1,26 @@
+The incident dataset and its derived scorings in this repository —
+incident_dataset.csv, incident_dataset_seed.csv, incident_dataset_tsri.csv,
+tsri-interrater/rater2_blind_scoring_sheet.csv, and the contents of
+figures/ and tables/ — are licensed under the
+
+    Creative Commons Attribution 4.0 International License (CC BY 4.0)
+    https://creativecommons.org/licenses/by/4.0/
+
+You are free to share and adapt this material for any purpose, including
+commercially, provided you give appropriate credit, link to the license, and
+indicate if changes were made.
+
+Suggested attribution:
+
+    A. Sharma and V. Ragupathy, "Trading System Resilience Incident Dataset
+    and TSRI Scoring" (2026). CC BY 4.0.
+
+The source code in this repository is licensed separately under the MIT
+License; see LICENSE.
+
+Note on sources: every record in the dataset was compiled from publicly
+available material — regulatory filings and enforcement actions, exchange and
+broker post-incident reports, and contemporaneous press coverage. The `source`
+and `verify` columns cite that material. Copyright in the underlying source
+documents remains with their respective publishers; this license covers the
+compilation, coding, and scoring only.
