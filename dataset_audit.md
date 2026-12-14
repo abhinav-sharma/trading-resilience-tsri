@@ -1,5 +1,5 @@
 # Dataset Audit — `incident_dataset_seed.csv`
-**Auditor:** Claude (Cowork session) | **Date:** 2026-06-20  
+**Date:** 2026-06-20  
 **Purpose:** Pre-Phase-1 quality gate for IEEE Access submission. Every finding here must be resolved before data enters the manuscript.
 
 ---
