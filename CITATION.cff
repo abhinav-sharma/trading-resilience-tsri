@@ -18,8 +18,9 @@ authors:
     given-names: Viswapriyan
     orcid: "https://orcid.org/0009-0005-4806-3953"
 version: "1.0.0"
-date-released: "2026-12-14"
+date-released: "2026-12-19"
 license: MIT
+repository-code: "https://github.com/abhinav-sharma/trading-resilience-tsri"
 keywords:
   - trading systems
   - resilience
